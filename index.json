@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "Buddy Insights 社区索引",
+    "en": "Buddy Insights"
+  },
+  "plugins": [
+    {
+      "name": "dsh-buddy-insights",
+      "title": {
+        "en": "Buddy Insights",
+        "zh": "Buddy Insights · 用量与账号"
+      },
+      "description": {
+        "en": "Local Harness usage trends, anonymous CSV export and optional account dashboard",
+        "zh": "本机 Token 与缓存趋势、工作区筛选、匿名导出和可选账号面板"
+      },
+      "homepage": "https://github.com/swzwsj/dsh-buddy-insights",
+      "repository": {
+        "url": "https://github.com/swzwsj/dsh-buddy-insights"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797091401,
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/swzwsj/dsh-buddy-insights",
+            "commit": "a51d09d042c4fb00a3260819bc4b2f284f957850"
+          }
+        }
+      ]
+    }
+  ]
+}
